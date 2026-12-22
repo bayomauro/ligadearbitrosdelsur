@@ -6,7 +6,7 @@ Datos relevados de fuentes públicas (Google Site, Instagram, Facebook, guías y
 
 - [x] **Logo.** La liga definió el logo a usar. Ya está aplicado en el header y el footer de las páginas, en `favicon-32.png`, `apple-touch-icon.png` y `og-cover.jpg`. Si tienen una versión vectorial (SVG, PDF o AI), se puede reemplazar el PNG para impresiones grandes.
 - [ ] **Datos vigentes del curso** (`escuela.html` y bloque "Escuela" de `index.html`). Se tomaron de un flyer de 2023:
-  - Modalidad presencial en Wilde.
+  - Modalidad: a confirmar. La liga cerró la sede física; el sitio dice "Consultar por WhatsApp".
   - Duración de un año.
   - Edad mínima: desde 17 años.
   - Instructor: Fernando Torres (confirmado por la liga).
@@ -20,11 +20,9 @@ Datos relevados de fuentes públicas (Google Site, Instagram, Facebook, guías y
 
 ## 2. Datos institucionales
 
-- [ ] **Código postal.** No se muestra en el sitio. Las fuentes públicas muestran dos valores: B1875 y B1874BEO (OpenStreetMap). Confirmar cuál corresponde y si se agrega a la dirección y al JSON-LD.
-- [ ] **Teléfonos y email vigentes:** WhatsApp +54 9 11 4418-0158, teléfono fijo 11 4418-0158 (se muestra sin +54) y `ligaarbitrossur@gmail.com`. Confirmar que el fijo sigue activo y quién atiende el WhatsApp.
-- [ ] **Dirección de la sede:** Cangallo 6512, Wilde, partido de Avellaneda. Confirmar que las designaciones y los cursos se hacen ahí.
-- [ ] **"Escribinos antes de acercarte".** Si la sede recibe visitas sin aviso, revisar esa frase en `contacto.html`.
-- [ ] **Referencia de ubicación.** `contacto.html` dice "a pocos minutos del centro de Avellaneda". Si quieren una referencia más precisa (estación, colectivos, avenida), pasarla y se reemplaza.
+- [x] **Sede física.** La liga confirmó que cierra la sede y no tendrá dirección física. Se quitaron la dirección, el mapa, el teléfono asociado a la sede y las referencias a "sede en Wilde" de todas las páginas y del JSON-LD. Wilde y Avellaneda quedan solo como origen histórico.
+- [x] **Teléfonos y email:** WhatsApp +54 9 11 4418-0158, teléfono fijo 11 4418-0158 (confirmado activo; se muestra sin +54) y `ligaarbitrossur@gmail.com`.
+- [ ] **Nombres de la sede anterior:** si en algún momento quieren mencionar en qué lugar funcionó históricamente, pasarlo.
 - [ ] **Redacción sobre historia** (`nosotros.html`):
   - La liga se fundó en 1971 (año definido por la liga; ya no se muestra la fecha exacta).
   - "Más de 50 años de vigencia" (confirmado por la liga).
@@ -46,13 +44,13 @@ Datos relevados de fuentes públicas (Google Site, Instagram, Facebook, guías y
 - [ ] **Instagram:** https://www.instagram.com/ligadearbitrosdelsur/
 - [ ] **Facebook:** https://www.facebook.com/ligadearbitrosdelsur/
 - [ ] Confirmar que ambas cuentas siguen activas y son las únicas oficiales.
-- [x] **Link de Google Maps** de `contacto.html`: apunta al enlace corto oficial de la liga (`https://maps.app.goo.gl/8uFvpD4J1kBzraCY6`).
+- [x] **Link de Google Maps:** se quitó de `contacto.html` junto con el mapa, porque la liga ya no tiene sede física.
 
 ## 5. Publicación y SEO
 
-- [ ] **Dominio final** (sugerencia: `ligadearbitrosdelsur.com.ar`, a chequear en nic.ar). Hoy `og:image` usa una ruta relativa; al publicar hay que pasarla a URL absoluta en las seis páginas.
-- [ ] Agregar `og:url`, `link rel="canonical"` y `sitemap.xml` cuando exista dominio.
-- [ ] En `index.html`, el JSON-LD usa dirección y redes. Si confirman código postal o coordenadas, se agregan.
-- [ ] Si quieren medir visitas, definir herramienta (por ejemplo Plausible o Cloudflare Web Analytics) y avisar antes de instalar cookies o scripts de terceros.
+- [x] **Publicación:** GitHub Pages en `https://bayomauro.github.io/ligadearbitrosdelsur/` (repo `bayomauro/ligadearbitrosdelsur`). `canonical`, `og:url`, `og:image` absoluta, `sitemap.xml`, `robots.txt` y `404.html` ya están configurados para esa ruta base.
+- [ ] **Dominio final** (sugerencia: `ligadearbitrosdelsur.com.ar`, a chequear en nic.ar). Si se pasa a dominio propio en la raíz, actualizar `canonical`, `og:url`, `og:image`, `sitemap.xml`, `robots.txt` y las rutas de `404.html`.
+- [x] **JSON-LD:** se quitó la dirección porque no hay sede física. Mantiene email, teléfono, área de cobertura y redes.
+- [x] **Google Tag Manager:** `GTM-MTRXRMP4` instalado en el `<head>` y el `<noscript>` de las seis páginas.
 - [ ] El formulario de `contacto.html` no tiene backend: arma un mensaje y abre WhatsApp. Si quieren recibir consultas por email o guardar datos, eso requiere un servicio externo y un aviso de privacidad.
 - [ ] Tener a mano la versión final de estos datos permite actualizar el sitio sin tocar el diseño.

@@ -1,6 +1,6 @@
 # Liga de Árbitros del Sur: sitio web
 
-Sitio estático de la Liga de Árbitros del Sur (LAS), Wilde, Avellaneda. Son archivos HTML, CSS y JavaScript sin build ni dependencias: se puede abrir, editar y publicar en cualquier hosting de sitios estáticos.
+Sitio estático de la Liga de Árbitros del Sur (LAS), con origen en Wilde, Avellaneda. Son archivos HTML, CSS y JavaScript sin build ni dependencias: se puede abrir, editar y publicar en cualquier hosting de sitios estáticos.
 
 ## Estructura
 
@@ -10,7 +10,7 @@ liga-arbitros-del-sur/
 ├── arbitros.html         Servicios de arbitraje y preguntas frecuentes
 ├── escuela.html          Escuela de árbitros y staff
 ├── nosotros.html         Historia y organización
-├── contacto.html         Canales de contacto, formulario y sede
+├── contacto.html         Canales de contacto y formulario
 ├── 404.html              Página de error (la usan Netlify, Cloudflare Pages y GitHub Pages)
 ├── robots.txt
 ├── sitemap.xml
@@ -19,7 +19,7 @@ liga-arbitros-del-sur/
 │   ├── css/styles.css
 │   ├── js/main.js
 │   ├── fonts/            Bebas Neue y Source Sans 3 (self-hosted)
-│   └── img/              Fotos, logo, favicons, portada OG y mapa
+│   └── img/              Fotos, logo, favicons y portada OG
 └── design-system/        Referencia de diseño
 ```
 
@@ -35,12 +35,12 @@ Después abrí `http://localhost:8000`. Abrir los HTML con doble clic puede fall
 
 ## Cómo editar
 
-Los datos de contacto, el menú y el pie se repiten en cada página HTML. Si cambiás algo global (teléfono, WhatsApp, email, redes, dirección o una sección del menú), hacelo en los seis archivos `.html` con "Buscar y reemplazar en archivos".
+Los datos de contacto, el menú y el pie se repiten en cada página HTML. Si cambiás algo global (teléfono, WhatsApp, email, redes o una sección del menú), hacelo en los seis archivos `.html` con "Buscar y reemplazar en archivos".
 
 - **WhatsApp:** el número aparece como `5491144180158` dentro de links `https://wa.me/...`. Los mensajes precargados van codificados después de `?text=`. Si cambiás el texto de un mensaje, probá el link en el navegador para confirmar que abre WhatsApp con el texto correcto.
 - **Teléfono fijo:** `tel:1144180158` y el texto visible `11 4418-0158` (sin +54: solo llamadas locales).
 - **Email:** `ligaarbitrossur@gmail.com`.
-- **Fotos:** están en `assets/img/`. Para reemplazar una, usá el mismo nombre de archivo y formato WebP, conservando las proporciones (5:3 la de `equipo-arbitral.webp`; cuadradas las de `arbitros-en-cancha.webp` e `historia-las.webp`; 16:9 la de `arbitros-en-partido.webp` y el mapa). Las medidas están en los atributos `width` y `height` de cada `<img>`.
+- **Fotos:** están en `assets/img/`. Para reemplazar una, usá el mismo nombre de archivo y formato WebP, conservando las proporciones (5:3 la de `equipo-arbitral.webp`; cuadradas las de `arbitros-en-cancha.webp` e `historia-las.webp`; 16:9 la de `arbitros-en-partido.webp`). Las medidas están en los atributos `width` y `height` de cada `<img>`.
 - **Curso:** fechas, requisitos, instructor y condiciones están en `escuela.html` y en el bloque "Escuela de árbitros" de `index.html`.
 - **Año del pie:** se actualiza solo con JavaScript (`data-year`).
 - **Formulario de contacto:** no envía datos a un servidor. Arma un mensaje y abre WhatsApp con el texto listo para enviar. Si JavaScript está desactivado, muestra los datos de contacto.
@@ -59,6 +59,5 @@ El sitio está publicado con GitHub Pages en **https://bayomauro.github.io/ligad
 ## Créditos y licencias
 
 - Tipografías: Bebas Neue y Source Sans 3, SIL Open Font License 1.1. Ver `assets/fonts/LICENCIAS.md`.
-- Mapa de la sede: datos de © colaboradores de OpenStreetMap, con atribución visible en la página de contacto.
 - Fotos: las de cancha, historia y partido provienen del Instagram público de la Liga de Árbitros del Sur; la foto principal (`equipo-arbitral.webp`) fue provista por la liga.
 - Logo: provisto por la liga. Está aplicado en el header y el footer de las páginas, en `favicon-32.png`, `apple-touch-icon.png` y `og-cover.jpg`. Si consiguen una versión vectorial (SVG, PDF o AI), conviene reemplazar el PNG para usarlo en tamaños grandes.
