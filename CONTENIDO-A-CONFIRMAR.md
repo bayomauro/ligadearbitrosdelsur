@@ -34,9 +34,9 @@ Datos relevados de fuentes públicas (Google Site, Instagram, Facebook, guías y
 
 - [x] **Cobertura:** CABA y AMBA (definido por la liga).
 - [ ] **Torneos de verano en enero y febrero.** Confirmar que siguen trabajando esos meses.
-- [ ] **Servicios listados:** ternas y equipos arbitrales, amistosos y pretemporada, ligas y torneos amateur/femeninos/de countries, sindicatos y empresas. Confirmar que todos siguen vigentes.
+- [x] **Servicios listados:** ternas y equipos arbitrales, amistosos y pretemporada, ligas y torneos amateur/femeninos/de countries, y torneos de clubes, municipios, gremios y empresas. La liga confirmó que trabaja con todo tipo de organizadores.
 - [x] **Planilla e informe disciplinario:** confirmado por la liga. La planilla resume el partido; el informe disciplinario se entrega cuando surge algo puntual. Se reemplazó "planillón" por "planilla".
-- [x] **Lo que resolvemos:** confirmado por la liga: confirmación anticipada, llegada antes del inicio y reemplazo si falta un árbitro; uniforme oficial para todo el staff, incluidos asistentes; en partidos calientes asignan árbitros con experiencia, coordinan la previa con el organizador y suman personal si hace falta; trabajan todos los días, con mayor movimiento en fines de semana y feriados, sin exigir reserva anticipada; emiten factura o comprobante para empresas y sindicatos si se necesita.
+- [x] **Lo que resolvemos:** confirmado por la liga: confirmación anticipada, llegada antes del inicio y reemplazo si falta un árbitro; uniforme oficial para todo el staff, incluidos asistentes; en partidos calientes asignan árbitros con experiencia, coordinan la previa con el organizador y suman personal si hace falta; trabajan todos los días, con mayor movimiento en fines de semana y feriados, sin exigir reserva anticipada; emiten factura o comprobante para organizaciones, clubes y empresas si se necesita.
 - [ ] **Aranceles y presupuestos.** El sitio no publica precios: propone pedir presupuesto por WhatsApp. Confirmar que esa es la modalidad.
 - [ ] **Claims descartados.** A propósito no se usan frases como "mejores aranceles", "salida laboral garantizada" ni "avalados por AFA/IAF", porque no hay respaldo público. Si la liga puede probarlos, se evalúan antes de sumarlos.
 
